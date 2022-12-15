@@ -49,7 +49,7 @@
 | User | Reader bisa akses profile kita, hanya di informasi nama, linkedin, foto, dan kategori | must have | |
 | User | Kalau bisa ketika orang daftar, dia langsung dapat nomor urut unik sehingga dia bisa jadi affiliate untuk produk kita | must have | |
 
-# Tingkatan/Leveling User
+### Tingkatan/Leveling User
 | Kategori | Bintang | Score |
 | ------------- | ------------- | ------------- |
 | Newbie | Bintang Satu | Baru Daftar |
